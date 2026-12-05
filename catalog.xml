@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="opds.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>newsrack</id>
+<title>News Rack</title>
+<updated>2026-12-05T06:00:20Z</updated>
+<author>
+<name>https://codejar-lab.github.io/newsrack-v3/</name>
+<uri>https://codejar-lab.github.io/newsrack-v3/</uri>
+</author>
+<link rel="self" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="start" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Indian Newspapers" href="http://codejar-lab.github.io/newsrack-v3/indian-newspapers.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Daily" href="http://codejar-lab.github.io/newsrack-v3/daily.xml"/>
+<entry>
+<id>india-opinion</id>
+<title>027 Daily Digest - 05-12-2026</title>
+<summary>Daily Digest - 05-12-2026 published at 2026-12-05 12:30AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;With aqua splash, bringing back colour, hitting refresh&lt;/li&gt;&lt;li&gt;India has entered the “high” human development bracket. There is a long road ahead&lt;/li&gt;&lt;li&gt;Opposition, stop smears; Government, start listening&lt;/li&gt;&lt;li&gt;Signals from RBI: Buoyant economy, stubborn inflation&lt;/li&gt;&lt;li&gt;To assess welfare, India must first define it&lt;/li&gt;&lt;li&gt;Banning films, TV shows comes at a cost. But who pays the price?&lt;/li&gt;&lt;li&gt;Amarinder Singh rejoins Congress: What happened after he first quit the party in 1984&lt;/li&gt;&lt;li&gt;How RBI’s single route could boost foreign investment in corporate bonds&lt;/li&gt;&lt;li&gt;How Nepal declared missing flood victims dead, and what it means for families of 213 Indians&lt;/li&gt;&lt;li&gt;Unequal progress&lt;/li&gt;&lt;li&gt;Long transition&lt;/li&gt;&lt;li&gt;India must secure its strategic space in West Asia&lt;/li&gt;&lt;li&gt;New Delhi needs a pipeline to global institutions&lt;/li&gt;&lt;li&gt;Is Big Tech undermining democracy?&lt;/li&gt;&lt;li&gt;When AI bought time for us to stop and think&lt;/li&gt;&lt;li&gt;Delimitation’s legal shield is not absolute&lt;/li&gt;&lt;li&gt;Rahi Masoom Reza at 100: the pen that refused to yield&lt;/li&gt;&lt;li&gt;letters to the editor&lt;/li&gt;&lt;li&gt;The DAILY QUIZ&lt;/li&gt;&lt;li&gt;Know your English&lt;/li&gt;&lt;li&gt;The risky world of chemsex and the need to talk about it openly&lt;/li&gt;&lt;li&gt;THE HEALTH QUIZ&lt;/li&gt;&lt;li&gt;The rise of regenerative dermatology and what it means for patients&lt;/li&gt;&lt;li&gt;Unhappy relatives at the Tata Steel-APL Apollo wedding&lt;/li&gt;&lt;li&gt;Closing The Loop&lt;/li&gt;&lt;li&gt;Your PEEK Into The Day: 5 Stories That Deserve The Front Page&lt;/li&gt;&lt;li&gt;Why Flipkart picked a Wall Street veteran as CEO; Razorpay plans Rs 2,700 crore fresh issue&lt;/li&gt;&lt;li&gt;How far has AI really come in medicine?&lt;/li&gt;&lt;li&gt;India needs better, not more food&lt;/li&gt;&lt;li&gt;Tidbits:&lt;/li&gt;&lt;li&gt;India's Warm Winter Puts Wheat At Risk&lt;/li&gt;&lt;li&gt;Why Imports Could Hurt Farmers' Gains&lt;/li&gt;&lt;li&gt;erstwhile&lt;/li&gt;&lt;li&gt;The Download: Air-breathing satellites and AI’s drug industry takeover&lt;/li&gt;&lt;/ul&gt;Opinion, Op-Ed and Editorial pages of Business Standard, The Hindu, Live Mint and The Indian Express, the Science page of The Hindu, plus a set of newsletters.</content>
+<updated>2026-12-05T00:30:13Z</updated>
+<category term="Indian Newspapers" label="Indian Newspapers"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-india-opinion.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-india-opinion.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-india-opinion.epub"/>
+</entry>
+<entry>
+<id>inshorts</id>
+<title>027 Inshorts - 05-12-2026</title>
+<summary>Inshorts - 05-12-2026 published at 2026-12-05 12:30AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;Top Stories&lt;/li&gt;&lt;li&gt;Trending&lt;/li&gt;&lt;li&gt;Business&lt;/li&gt;&lt;li&gt;Politics&lt;/li&gt;&lt;li&gt;World&lt;/li&gt;&lt;li&gt;India&lt;/li&gt;&lt;li&gt;Startup&lt;/li&gt;&lt;li&gt;Technology&lt;/li&gt;&lt;li&gt;Sports&lt;/li&gt;&lt;li&gt;Science&lt;/li&gt;&lt;li&gt;Entertainment&lt;/li&gt;&lt;li&gt;Automobile&lt;/li&gt;&lt;li&gt;Education&lt;/li&gt;&lt;li&gt;Environment&lt;/li&gt;&lt;li&gt;Hatke&lt;/li&gt;&lt;li&gt;Miscellaneous&lt;/li&gt;&lt;/ul&gt;Section-wise 60-word news summaries from Inshorts (&lt;a href=&quot;https://inshorts.com/en/read&quot; rel=&quot;noreferrer nofollow noopener&quot; target=&quot;_blank&quot;&gt;https://inshorts.com/en/read&lt;/a&gt;).</content>
+<updated>2026-12-05T00:30:18Z</updated>
+<category term="Daily" label="Daily"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-inshorts.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-inshorts.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/027-2026-12-05-inshorts.epub"/>
+</entry>
+</feed>
