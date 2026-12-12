@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="opds.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>newsrack</id>
+<title>News Rack</title>
+<updated>2026-12-12T06:02:03Z</updated>
+<author>
+<name>https://codejar-lab.github.io/newsrack-v3/</name>
+<uri>https://codejar-lab.github.io/newsrack-v3/</uri>
+</author>
+<link rel="self" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="start" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Indian Newspapers" href="http://codejar-lab.github.io/newsrack-v3/indian-newspapers.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Daily" href="http://codejar-lab.github.io/newsrack-v3/daily.xml"/>
+<entry>
+<id>india-opinion</id>
+<title>020 Daily Digest - 12-12-2026</title>
+<summary>Daily Digest - 12-12-2026 published at 2026-12-12 12:31AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;Between loneliness and solitude: Influencers and a fact of life&lt;/li&gt;&lt;li&gt;Nipah’s lesson: Human, animal health have links&lt;/li&gt;&lt;li&gt;An uncertain world, hawkish central banks&lt;/li&gt;&lt;li&gt;An opponent wants Vinesh Phogat back. Her federation does not&lt;/li&gt;&lt;li&gt;Modi in US, Canada: In a rupturing world, building a new multilateralism&lt;/li&gt;&lt;li&gt;‘Tiger hai, gadha nahi’ – the tiger in Tamil Nadu does its thing, and we do what we do&lt;/li&gt;&lt;li&gt;Punch the Monkey dies: How a lonely macaque became an internet sensation&lt;/li&gt;&lt;li&gt;616 points in 35 minutes: How oil price fall helped stock market shrug off global selloff&lt;/li&gt;&lt;li&gt;Why Cyclone Kaani crossing Maldives is a ‘rarest-of-the rare’ phenomenon&lt;/li&gt;&lt;li&gt;Symbol of syncretism&lt;/li&gt;&lt;li&gt;Turbulent skies&lt;/li&gt;&lt;li&gt;India-Canada ties, a new normal and opportunity&lt;/li&gt;&lt;li&gt;Industry must capitalise on the FTA momentum&lt;/li&gt;&lt;li&gt;Is India ready for a super El Niño?&lt;/li&gt;&lt;li&gt;KTO and his slow horses&lt;/li&gt;&lt;li&gt;Cure of Tuberculosis&lt;/li&gt;&lt;li&gt;Apparent bias and judicial fairness&lt;/li&gt;&lt;li&gt;What does the next phase of Sagarmala aim to achieve?&lt;/li&gt;&lt;li&gt;How the logic of numbers can undermine the spirit and substance of democracy&lt;/li&gt;&lt;li&gt;letters to the editor&lt;/li&gt;&lt;li&gt;The DAILY QUIZ&lt;/li&gt;&lt;li&gt;Know your English&lt;/li&gt;&lt;li&gt;Understanding difference between food allergy, intolerance and sensitivity&lt;/li&gt;&lt;li&gt;How early vascular care can prevent strokes and amputations&lt;/li&gt;&lt;li&gt;The Atomberg Technologies IPO explained&lt;/li&gt;&lt;li&gt;Fall in forex reserves, BHEL’s Rs 2,000 cr-2,500 cr gas turbine order, &amp; more&lt;/li&gt;&lt;li&gt;Closing The Loop&lt;/li&gt;&lt;li&gt;Your PEEK Into The Day: 5 Stories That Deserve The Front Page&lt;/li&gt;&lt;li&gt;Amazon bets big on AI and exports in India; How Pratilipi built a unique platform for Indian storytelling&lt;/li&gt;&lt;li&gt;Can Atomberg earn money beyond its fans?&lt;/li&gt;&lt;li&gt;India’s trade fight with China over a few grams of paper&lt;/li&gt;&lt;li&gt;Tidbits&lt;/li&gt;&lt;li&gt;Why Is India's Forest Survey Late?&lt;/li&gt;&lt;li&gt;Why India Is Buying Europe's Clean Energy Know-How&lt;/li&gt;&lt;li&gt;sophistry&lt;/li&gt;&lt;li&gt;The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan&lt;/li&gt;&lt;/ul&gt;Opinion, Op-Ed and Editorial pages of Business Standard, The Hindu, Live Mint and The Indian Express, the Science page of The Hindu, plus a set of newsletters.</content>
+<updated>2026-12-12T00:31:55Z</updated>
+<category term="Indian Newspapers" label="Indian Newspapers"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-india-opinion.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-india-opinion.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-india-opinion.epub"/>
+</entry>
+<entry>
+<id>inshorts</id>
+<title>020 Inshorts - 12-12-2026</title>
+<summary>Inshorts - 12-12-2026 published at 2026-12-12 12:32AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;Top Stories&lt;/li&gt;&lt;li&gt;Trending&lt;/li&gt;&lt;li&gt;Business&lt;/li&gt;&lt;li&gt;Politics&lt;/li&gt;&lt;li&gt;World&lt;/li&gt;&lt;li&gt;India&lt;/li&gt;&lt;li&gt;Startup&lt;/li&gt;&lt;li&gt;Technology&lt;/li&gt;&lt;li&gt;Sports&lt;/li&gt;&lt;li&gt;Science&lt;/li&gt;&lt;li&gt;Entertainment&lt;/li&gt;&lt;li&gt;Automobile&lt;/li&gt;&lt;li&gt;Education&lt;/li&gt;&lt;li&gt;Environment&lt;/li&gt;&lt;li&gt;Hatke&lt;/li&gt;&lt;li&gt;Miscellaneous&lt;/li&gt;&lt;/ul&gt;Section-wise 60-word news summaries from Inshorts (&lt;a href=&quot;https://inshorts.com/en/read&quot; rel=&quot;noreferrer nofollow noopener&quot; target=&quot;_blank&quot;&gt;https://inshorts.com/en/read&lt;/a&gt;).</content>
+<updated>2026-12-12T00:32:01Z</updated>
+<category term="Daily" label="Daily"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-inshorts.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-inshorts.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/020-2026-12-12-inshorts.epub"/>
+</entry>
+</feed>
