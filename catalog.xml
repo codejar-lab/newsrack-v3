@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="opds.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>newsrack</id>
+<title>News Rack</title>
+<updated>2026-12-18T06:00:28Z</updated>
+<author>
+<name>https://codejar-lab.github.io/newsrack-v3/</name>
+<uri>https://codejar-lab.github.io/newsrack-v3/</uri>
+</author>
+<link rel="self" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="start" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Indian Newspapers" href="http://codejar-lab.github.io/newsrack-v3/indian-newspapers.xml"/>
+<link rel="subsection" type="application/atom+xml;profile=opds-catalog;kind=acquisition" title="Daily" href="http://codejar-lab.github.io/newsrack-v3/daily.xml"/>
+<entry>
+<id>india-opinion</id>
+<title>014 Daily Digest - 18-12-2026</title>
+<summary>Daily Digest - 18-12-2026 published at 2026-12-18 12:30AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;RJD-Congress alliance on the brink signals larger political shifts&lt;/li&gt;&lt;li&gt;Why should the young have all the fun?&lt;/li&gt;&lt;li&gt;Workers’ safety first: Asansol tragedy calls for mining reform&lt;/li&gt;&lt;li&gt;Vinesh Phogat’s arc will inspire others&lt;/li&gt;&lt;li&gt;Pratap Bhanu Mehta: The tension between trade and strategic autonomy will only sharpen&lt;/li&gt;&lt;li&gt;Vinesh Phogat vs WFI: Sports fiefdoms in India must fall&lt;/li&gt;&lt;li&gt;Why many intellectual property rights cases come to Delhi HC, when they can be turned away&lt;/li&gt;&lt;li&gt;5 highlights from the G20 Summit in Miami, from AI to no mention of climate change&lt;/li&gt;&lt;li&gt;Cost vs clicks: Why hockey is on the chopping block for 2032 Olympics&lt;/li&gt;&lt;li&gt;Collective failure&lt;/li&gt;&lt;li&gt;Bad blood&lt;/li&gt;&lt;li&gt;The wider stakes of declaring a tree sacred&lt;/li&gt;&lt;li&gt;Delhi to Brussels, a turning point in EU-India ties&lt;/li&gt;&lt;li&gt;Dilemma of a national judicial service&lt;/li&gt;&lt;li&gt;Approaches to private higher education&lt;/li&gt;&lt;li&gt;Coal mine accidents went up as safety inspections dropped&lt;/li&gt;&lt;li&gt;Nuclear “overkill” capacity increases and threat of war too&lt;/li&gt;&lt;li&gt;A missed chance for electoral reform&lt;/li&gt;&lt;li&gt;What is the IIT-Accenture campus recruitment row?&lt;/li&gt;&lt;li&gt;The new math behind RBI panel’s 2029 post-quantum deadline&lt;/li&gt;&lt;li&gt;A quiz on Bhutan on the occasion of the Himalayan kingdom’s National Day&lt;/li&gt;&lt;li&gt;letters to the editor&lt;/li&gt;&lt;li&gt;Know your English&lt;/li&gt;&lt;li&gt;‘India has all the ingredients to become a global sustainable aviation fuel player’&lt;/li&gt;&lt;li&gt;American Samoans relish caviar-like worms during annual mass surfacing&lt;/li&gt;&lt;li&gt;Why are foreign investors coming back to India?&lt;/li&gt;&lt;li&gt;India-EU FTA signed, Reliance &amp; ONGC in Venezuela, &amp; more&lt;/li&gt;&lt;li&gt;A Hat-Trick of Trade Deals (*Conditions Apply)&lt;/li&gt;&lt;li&gt;Taming Trump’s Tariffs&lt;/li&gt;&lt;li&gt;Déjà Vu&lt;/li&gt;&lt;li&gt;Lowering the Walls&lt;/li&gt;&lt;li&gt;Your PEEK Into The Day: 5 Stories That Deserve The Front Page&lt;/li&gt;&lt;li&gt;How SIM-binding will change the way India messages&lt;/li&gt;&lt;li&gt;Ex-Peak XV trio raise $335M for Mettle Capital;&lt;/li&gt;&lt;li&gt;Meet the unicorns of 2026&lt;/li&gt;&lt;li&gt;India’s crops have an unbalanced diet&lt;/li&gt;&lt;li&gt;The world is learning to hoard its critical minerals&lt;/li&gt;&lt;li&gt;Tidbits:&lt;/li&gt;&lt;li&gt;Can India Inc Beat The Drought?&lt;/li&gt;&lt;li&gt;telegenic&lt;/li&gt;&lt;li&gt;The Download: AI’s year in 10 charts and China’s grip on rare earths&lt;/li&gt;&lt;/ul&gt;Opinion, Op-Ed and Editorial pages of Business Standard, The Hindu, Live Mint and The Indian Express, the Science page of The Hindu, plus a set of newsletters.</content>
+<updated>2026-12-18T00:30:21Z</updated>
+<category term="Indian Newspapers" label="Indian Newspapers"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-india-opinion.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-india-opinion.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-india-opinion.epub"/>
+</entry>
+<entry>
+<id>inshorts</id>
+<title>014 Inshorts - 18-12-2026</title>
+<summary>Inshorts - 18-12-2026 published at 2026-12-18 12:30AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;Top Stories&lt;/li&gt;&lt;li&gt;Trending&lt;/li&gt;&lt;li&gt;Business&lt;/li&gt;&lt;li&gt;Politics&lt;/li&gt;&lt;li&gt;World&lt;/li&gt;&lt;li&gt;India&lt;/li&gt;&lt;li&gt;Startup&lt;/li&gt;&lt;li&gt;Technology&lt;/li&gt;&lt;li&gt;Sports&lt;/li&gt;&lt;li&gt;Science&lt;/li&gt;&lt;li&gt;Entertainment&lt;/li&gt;&lt;li&gt;Automobile&lt;/li&gt;&lt;li&gt;Education&lt;/li&gt;&lt;li&gt;Environment&lt;/li&gt;&lt;li&gt;Hatke&lt;/li&gt;&lt;li&gt;Miscellaneous&lt;/li&gt;&lt;/ul&gt;Section-wise 60-word news summaries from Inshorts (&lt;a href=&quot;https://inshorts.com/en/read&quot; rel=&quot;noreferrer nofollow noopener&quot; target=&quot;_blank&quot;&gt;https://inshorts.com/en/read&lt;/a&gt;).</content>
+<updated>2026-12-18T00:30:26Z</updated>
+<category term="Daily" label="Daily"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-inshorts.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-inshorts.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/014-2026-12-18-inshorts.epub"/>
+</entry>
+</feed>
