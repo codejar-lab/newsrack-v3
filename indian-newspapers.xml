@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="opds.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>newsrack</id>
+<title>News Rack - Indian Newspapers</title>
+<updated>2027-01-02T06:01:05Z</updated>
+<author>
+<name>https://codejar-lab.github.io/newsrack-v3/</name>
+<uri>https://codejar-lab.github.io/newsrack-v3/</uri>
+</author>
+<link rel="self" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/indian-newspapers.xml"/>
+<link rel="start" type="application/atom+xml;profile=opds-catalog" href="http://codejar-lab.github.io/newsrack-v3/catalog.xml"/>
+<entry>
+<id>india-opinion</id>
+<title>364 Daily Digest - 02-01-2027</title>
+<summary>Daily Digest - 02-01-2027 published at 2027-01-02 12:30AM UTC</summary>
+<content type="text/html">Articles in this issue:&lt;ul&gt;&lt;li&gt;As plates shifted globally, UN stood still&lt;/li&gt;&lt;li&gt;Happy New Year, there’s work to be done&lt;/li&gt;&lt;li&gt;Ram Madhav: In 2027, the AI singularity is upon us&lt;/li&gt;&lt;li&gt;Amitabh Mattoo on Gurez avalanche: Buried in the snow, a village India could not hear&lt;/li&gt;&lt;li&gt;River diplomacy cannot depend on party alignments or changing state governments&lt;/li&gt;&lt;li&gt;India’s new anti-doping law: Why athletes won’t be only ones facing penalties&lt;/li&gt;&lt;li&gt;The 2027 economic calendar: Budget, China to RBI — 12 dates to watch out for&lt;/li&gt;&lt;li&gt;Can a friend be considered a ‘victim’ in a murder case? What Calcutta HC said&lt;/li&gt;&lt;li&gt;UPI transactions at record high, ACC &amp; Orient Cement merge with Ambuja, &amp; more&lt;/li&gt;&lt;li&gt;US copper tariff to double in 2028, IRFC signs Rs 8,000 cr loan agreements, &amp; more&lt;/li&gt;&lt;li&gt;Closing The Loop&lt;/li&gt;&lt;li&gt;New Year Special: 2026 Recap, 2027 Outlook&lt;/li&gt;&lt;li&gt;The Daily Brief: 2026 Wrapped&lt;/li&gt;&lt;li&gt;India's Year Of Climate Extremes&lt;/li&gt;&lt;li&gt;New Year, Old Deadlines&lt;/li&gt;&lt;li&gt;redux&lt;/li&gt;&lt;/ul&gt;Opinion, Op-Ed and Editorial pages of Business Standard, The Hindu, Live Mint and The Indian Express, the Science page of The Hindu, plus a set of newsletters.</content>
+<updated>2027-01-02T00:30:59Z</updated>
+<category term="Indian Newspapers" label="Indian Newspapers"/>
+<link rel="http://opds-spec.org/image" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/364-2027-01-02-india-opinion.jpg"/>
+<link rel="http://opds-spec.org/image/thumbnail" type="image/jpeg" href="http://codejar-lab.github.io/newsrack-v3/364-2027-01-02-india-opinion.thumb.jpg"/>
+<link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="http://codejar-lab.github.io/newsrack-v3/364-2027-01-02-india-opinion.epub"/>
+</entry>
+</feed>
